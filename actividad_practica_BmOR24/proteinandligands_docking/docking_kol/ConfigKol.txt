@@ -1,0 +1,14 @@
+receptor = Bmor24OR.pdbqt
+ligand = BombyKol_ligand.pdbqt
+
+center_x = 1.368
+center_y = -1.766
+center_z = 0.351
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 8
+
+out = Bmor24_bKol.pdbqt

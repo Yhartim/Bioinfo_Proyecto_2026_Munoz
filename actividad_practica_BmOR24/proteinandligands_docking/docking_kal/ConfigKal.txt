@@ -1,0 +1,14 @@
+receptor = Bmor24OR.pdbqt
+ligand = BombyKal_ligand.pdbqt
+
+center_x = 0.0
+center_y = 0.0
+center_z = 0.0
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 8
+
+out = Bmor24_BKal.pdbqt

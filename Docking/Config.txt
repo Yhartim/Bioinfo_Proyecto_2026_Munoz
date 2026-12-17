@@ -1,0 +1,14 @@
+receptor = Protein.pdbqt
+ligand = Dodecadienyl_ligand.pdbqt
+
+center_x = -1.785
+center_y = -2.73
+center_z = 0.392
+
+size_x = 18
+size_y = 18
+size_z = 18
+
+exhaustiveness = 8
+
+out = tutorial_out.pdbqt
